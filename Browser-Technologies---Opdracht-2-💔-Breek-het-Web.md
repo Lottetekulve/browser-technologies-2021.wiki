@@ -113,7 +113,7 @@ De app teams gaat al heel goed met deze problemen om.
 ![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/contrast.png)
 Maar teams is een app en we hebben het natuurlijk over websites. Teams was even als voorbeeld hoe het zou moeten.
 
-Pinterest met extension:
+## Pinterest met extension:
 Ik heb nu deze extension gedownload:https://chrome.google.com/webstore/detail/colorblinding/dgbgleaofjainknadoffbjkclicbbgaa/related
 Er zijn veel verschillende soorten kleurenblindheden. Door deze extension kun je selecteren welke color blindness je wilt zien en hierdoor zie jij hoe een persoon die kleurenblind is deze website zou zien.
 ### Red-Blind / Protanopia:
