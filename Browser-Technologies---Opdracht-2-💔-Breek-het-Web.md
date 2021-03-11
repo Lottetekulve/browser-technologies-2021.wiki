@@ -98,7 +98,7 @@ Voor slecht ziende en mensen die kleuren blind zijn, kan het soms heel lastig zi
 
 ## Testen:
 Je kunt een extension downloaden voor kleur verwijderen. Ook bestaan er extensions voor color blindness.
-![](./images/kleur2.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/kleur2.png)
 Met deze extension kun je je contrast verhogen.
 ![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/verhoogcontrast.png)
 
