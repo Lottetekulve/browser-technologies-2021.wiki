@@ -26,7 +26,7 @@ Naast dat de afbeeldingen soms niet zichtbaar zijn, heb je ook dat veel websites
 
 ## Testen:
 Ik gebruik een google chrome extension of images uit te zetten. De extension heet web developer.
-![chrome extension](chrome.png)
+![chrome extension](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/chrome.png)
 
 Voor safari kan het ook zo:
 - On Mac OSX, select the "Safari" menu.
