@@ -49,36 +49,36 @@ https://en.wikipedia.org/wiki/Help:Options_to_hide_an_image
 Iedereen op CMD gebruikt het of is er wel eens geweest, maar hoe ziet het eruit zonder afbeeldingen. En heeft CMD alt teksten geschreven of niet?
 ### Met afbeeldingen (hoe het hoort):
 Je ziet dat de website er nu goed uitziet, maar wel meteen een grote afbeelding gebruikt.
-![](./images/met.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/met.png)
 
 ### Zonder afbeeldingen:
 Je ziet dat wanneer de afbeeldingen uitstaan je de kleur er achter ziet.
 Het logo links boven in is weg en de search icon is ook weg. Verder is natuurlijk de grote afbeelding als achtergrond verdwenen.
-![](./images/zonder.png)
+[[https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/zonder.png]]
 
 ### Met alt tekst:
 Je ziet in het vorige plaatje dat de alt tekst niet meteen te zien is. Ik moest dit via mijn extension aan zetten. Daarnaast hebben ze niet voor alle afbeeldingen alt tekst geschreven. Alleen voor het cmd/hva icoon.
-![](./images/alt.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/alt.png)
 
 ## Pinterest:
 Pinterest draait 100% om de afbeeldingen. Wat gebeurd er als je hier de afbeeldingen weg haalt?
 
 ### Met afbeeldingen (hoe het hoort):
 Je ziet dat de website er nu goed uitziet, veel verschillende afbeeldingen geupload door veel verschillende gebruikers.
-![](./images/before.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/before.png)
 
 ### Zonder afbeeldingen:
 Je ziet dat wanneer de afbeeldingen uitstaan dat Pinterest de vlakken leuke random kleurtjes geeft om het alsnog op te vullen.
-![](./images/pinterest.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/pinterest.png)
 
 ### Met alt tekst:
 Je ziet in het vorige plaatje dat de alt tekst niet meteen te zien is. Ik moest dit via mijn extension aan zetten. Daarnaast hebben ze niet voor alle afbeeldingen alt tekst geschreven. Dit komt omdat gebruikers dit zelf moeten doen en veel gebruikers niet weten wat een alt tekst is. Overigens doet ook je eigen profielfoto het niet meer en wordt die hier een vreemde vorm door de alt tekst.
-![](./images/alt2.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/alt2.png)
 
 ## Zalando:
 Zonder afbeeldingen met alt tekst:
 Op deze wat meer professionele website zie je dat wel overal alt teksten zijn geschreven.
-![](./images/zalando.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/zalando.png)
 
 ## Fiksen:
 Hoe los je dit probleem op:
@@ -100,30 +100,30 @@ Voor slecht ziende en mensen die kleuren blind zijn, kan het soms heel lastig zi
 Je kunt een extension downloaden voor kleur verwijderen. Ook bestaan er extensions voor color blindness.
 ![](./images/kleur2.png)
 Met deze extension kun je je contrast verhogen.
-![](./images/verhoogcontrast.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/verhoogcontrast.png)
 
 ## Voorbeelden:
 Teams:
 De app teams gaat al heel goed met deze problemen om.
 ### Light mode:
-![](./images/light.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/light.png)
 ### Dark mode:
-![](./images/dark.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/dark.png)
 ### Hoog contrast:
-![](./images/contrast.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/contrast.png)
 Maar teams is een app en we hebben het natuurlijk over websites. Teams was even als voorbeeld hoe het zou moeten.
 
 Pinterest met extension:
 Ik heb nu deze extension gedownload:https://chrome.google.com/webstore/detail/colorblinding/dgbgleaofjainknadoffbjkclicbbgaa/related
 Er zijn veel verschillende soorten kleurenblindheden. Door deze extension kun je selecteren welke color blindness je wilt zien en hierdoor zie jij hoe een persoon die kleurenblind is deze website zou zien.
 ### Red-Blind / Protanopia:
-![](./images/red.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/red.png)
 ### Blue-Blind / Tritanopia:
-![](./images/red2.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images//red2.png)
 ### Hoog contrast:
-![](./images/red3.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/red3.png)
 ### Monochromacy / Achromatopsia:
-![](./images/blackandwhite.png)
+![](https://github.com/Lottetekulve/browser-technologies-2021/blob/master/images/blackandwhite.png)
 
 ## Fiksen:
 Je kunt op zulke problemen op te lossen een extension downloaden. Bijvoorbeeld deze:
